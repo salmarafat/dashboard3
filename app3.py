@@ -7,7 +7,7 @@ st.set_page_config(layout="wide")
 # ======================
 # 📂 Load Data
 # ======================
-df = pd.read_excel(r"C:\Users\Rana\Downloads\01KP0PMPWV4XWEC82MBX4MZ0YX.xlsx")
+df = pd.read_excel(r"01KP0PMPWV4XWEC82MBX4MZ0YX.xlsx")
 
 # ======================
 # 🧹 Preprocessing
